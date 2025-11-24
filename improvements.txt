@@ -1,0 +1,114 @@
+✅ BiLSTM
+✅ LayerNorm
+✅ Normalization
+✅ Scheduler
+✅ Weight decay
+✅ Gradient clipping
+✅ Longer sequences
+✅ Train/Val split
+✅ Balanced sampling
+✅ All improvements above
+LayerNorm
+Larger model: hidden_size = 256
+BiLSTM
+More training data
+Noise augmentation
+Better normalization
+learning rate Scheduler
+1️⃣ Model Architecture Improvements
+
+Larger models: Increase hidden size, number of layers, attention heads (if using Transformers).
+
+Bidirectional layers: BiLSTM / BiGRU can capture context from both directions.
+
+Residual connections / skip connections for deeper networks.
+
+Layer Normalization / Batch Normalization / Group Normalization to stabilize training.
+
+Dropout / Spatial Dropout to reduce overfitting.
+
+Attention mechanisms (for sequences).
+
+2️⃣ Data Improvements
+
+More training data (the single most effective thing).
+
+Balanced sampling / class weighting to handle imbalanced datasets.
+
+Data augmentation / noise injection:
+
+Gaussian noise on inputs
+
+Random cropping / time warping (for sequences)
+
+Mixup or CutMix (for images)
+
+Longer sequences / context windows for sequence models.
+
+Feature engineering / additional modalities (e.g., velocity or acceleration for pose data).
+
+3️⃣ Optimization & Training Tricks
+
+Learning rate scheduler: StepLR, Cosine Annealing, OneCycleLR, ReduceLROnPlateau.
+
+Weight decay / L2 regularization to prevent overfitting.
+
+Gradient clipping to prevent exploding gradients in RNNs/LSTMs.
+
+Optimizers: AdamW, Ranger, RAdam for better convergence.
+
+Mixed precision training (FP16) to speed up training.
+
+Warmup learning rate for stable initial training.
+
+4️⃣ Loss & Evaluation Techniques
+
+Better loss functions:
+
+Focal Loss for imbalanced classes
+
+Smooth L1 or Huber loss for regression
+
+Label smoothing for classification.
+
+Weighted loss for class imbalance.
+
+Early stopping to avoid overfitting.
+
+5️⃣ Regularization & Generalization
+
+Dropout / DropConnect
+
+Noise injection in inputs or embeddings
+
+Data augmentation
+
+Weight decay / L2 regularization
+
+Stochastic depth / layer dropping (for deep nets).
+
+6️⃣ Training Procedure Improvements
+
+Longer training / more epochs (with patience for overfitting).
+
+Better train/validation split (stratified if needed).
+
+Curriculum learning: start with easier examples, then harder ones.
+
+Batch size tuning: smaller batch = more regularization, larger batch = faster convergence.
+
+Gradient accumulation for very large models with memory limits.
+
+Checkpoint averaging / model ensembling.
+
+7️⃣ Advanced Techniques
+
+Pretraining / transfer learning on similar tasks.
+
+Semi-supervised learning (pseudo-labeling).
+
+Self-supervised learning / representation learning.
+
+Knowledge distillation (teacher-student models).
+
+Hyperparameter tuning (learning rate, hidden size, dropout, etc.).
